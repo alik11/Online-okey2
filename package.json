@@ -1,0 +1,11 @@
+{
+  "name": "101-okey-online",
+  "version": "1.0.1",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
